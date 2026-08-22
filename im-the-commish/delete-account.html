@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How to delete your I'm the Commish account and data">
+    <title>Delete Your Account | I'm the Commish</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dogs.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        .legal-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 120px 20px 60px;
+        }
+        .legal-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+        .legal-content .last-updated {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+        .legal-content h2 {
+            font-size: 1.5rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+        .legal-content h3 {
+            font-size: 1.2rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+        .legal-content p, .legal-content li {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        .legal-content ul, .legal-content ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .legal-content a {
+            color: var(--accent-primary);
+        }
+    </style>
+</head>
+<body class="dogs-page">
+    <nav class="navbar navbar-dark">
+        <div class="nav-container">
+            <a href="./" class="nav-logo">ITC</a>
+            <ul class="nav-menu">
+                <li><a href="./" class="nav-link">App Home</a></li>
+                <li><a href="/" class="nav-link">About Tim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="legal-content">
+        <h1>Delete Your Account</h1>
+        <p class="last-updated">Last Updated: August 22, 2026</p>
+
+        <p>This page explains how to delete your I'm the Commish account and the data associated with it. You can delete your account directly in the app, or request deletion by email if you no longer have the app installed.</p>
+
+        <h2>Option 1: Delete Your Account in the App (Fastest)</h2>
+        <ol>
+            <li>Open I'm the Commish and go to the <strong>Profile</strong> tab.</li>
+            <li>Scroll to the <strong>Account</strong> section.</li>
+            <li>Tap <strong>Delete Account</strong>.</li>
+            <li>Confirm that you want to delete your account.</li>
+        </ol>
+        <p>Deletion is immediate. Once you confirm, your account is removed and you are signed out of the app.</p>
+
+        <h2>Option 2: Request Deletion by Email</h2>
+        <p>If you no longer have the app installed or are unable to sign in, you can request deletion by email. Send a message to:</p>
+        <p>Email: <a href="#" id="contact-email-delete">[Click to reveal]</a></p>
+        <p>Please include the following so we can locate your account:</p>
+        <ul>
+            <li>Subject line: <strong>Delete my account</strong></li>
+            <li>The username shown on the Profile tab of the app</li>
+        </ul>
+        <p>Deletion requests sent by email are processed within 30 days.</p>
+
+        <h2>What Is Deleted</h2>
+        <p>When your account is deleted, we remove:</p>
+        <ul>
+            <li>Your account and profile, including your username, your email address (if you provided one), and your device identifier</li>
+            <li>Your picks</li>
+            <li>Your contest memberships and any chat messages you posted</li>
+            <li>Your notification preferences and push notification tokens</li>
+        </ul>
+
+        <h2>What May Be Retained</h2>
+        <ul>
+            <li>Anonymized aggregate contest results and standings for contests you participated in. Your username is removed from these records.</li>
+            <li>Server logs and backups, which may contain your data for up to 30 days after deletion. After that period they are purged.</li>
+        </ul>
+
+        <h2>Questions</h2>
+        <p>For more details on how we handle your information, see our <a href="privacy.html">Privacy Policy</a>. If you have any questions about account deletion, reach out using the email address above or visit our <a href="support.html">Support</a> page.</p>
+    </main>
+
+    <footer class="footer dogs-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><ellipse cx="12" cy="12" rx="10" ry="7" transform="rotate(-45 12 12)" stroke="currentColor" stroke-width="1.5"/><path d="M6.5 6.5L17.5 17.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M9 8L8 9M12 11L11 12M15 14L14 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                    <span class="footer-name">I'm the Commish</span>
+                </div>
+                <div class="footer-links">
+                    <a href="/">About the Developer</a>
+                    <a href="support.html">Support</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="delete-account.html">Delete Account</a>
+                </div>
+                <p class="footer-copyright">&copy; <span id="copyright-year"></span> Tim Dietrich. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        (function() {
+            var el = document.getElementById('contact-email-delete');
+            if (el) {
+                el.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    var u = 'timdietrich', d = 'gmail', t = 'com';
+                    var addr = u + '@' + d + '.' + t;
+                    this.href = 'mail' + 'to:' + addr;
+                    this.textContent = addr;
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
