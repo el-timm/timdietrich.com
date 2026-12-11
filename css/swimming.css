@@ -1,0 +1,187 @@
+/* ========================================
+   Swimming tools page (DQ U branding)
+   Colours sampled from the DQ U YouTube banner and logo:
+   deep navy, ocean blue, gold lettering, white swimmer.
+   ======================================== */
+.swim-page {
+    --swim-navy: #02213b;
+    --swim-navy-2: #06243e;
+    --swim-ocean: #043f65;
+    --swim-ocean-light: #1b6a9a;
+    --swim-gold: #d4b15f;
+    --swim-gold-light: #e6cc8a;
+    --swim-gold-dark: #b8963f;
+    --swim-ink: #0f1c2b;
+    --swim-muted: #5b6b7d;
+    --swim-page-bg: #f4f7fa;
+    --swim-card: #ffffff;
+    --swim-line: #dbe3ec;
+    background: var(--swim-page-bg);
+    color: var(--swim-ink);
+}
+
+/* Navbar in DQ U navy */
+.swim-page .navbar-dark {
+    background: rgba(2, 33, 59, 0.96);
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+.swim-page .navbar-dark .nav-link::after { background: var(--swim-gold); }
+.swim-page .navbar-dark .nav-cta { background: var(--swim-gold); color: var(--swim-navy) !important; }
+.swim-page .navbar-dark .nav-cta:hover { background: var(--swim-gold-light); }
+
+.nav-youtube { display: inline-flex; align-items: center; gap: 0.45rem; }
+.nav-youtube .nav-dqu { width: 22px; height: 22px; border-radius: 50%; border: 1px solid rgba(212, 177, 95, 0.8); }
+.nav-youtube .nav-icon { color: #ff0000; }
+
+/* Hero on the banner's water */
+.swim-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 120px 0 56px;
+    color: var(--white);
+    background:
+        linear-gradient(180deg, rgba(2, 33, 59, 0.55) 0%, rgba(2, 33, 59, 0.85) 100%),
+        url("../images/dqu-banner.jpg") center / cover no-repeat,
+        var(--swim-navy);
+}
+.swim-hero-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 var(--space-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2xl);
+}
+.swim-hero-logo {
+    width: 168px;
+    height: 168px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    border: 3px solid rgba(212, 177, 95, 0.9);
+}
+.swim-kicker {
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.8rem;
+    color: var(--swim-gold);
+    margin: 0 0 var(--space-sm);
+}
+.swim-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    line-height: 1.1;
+    margin: 0 0 var(--space-sm);
+    color: var(--white);
+}
+.swim-title em { font-style: normal; color: var(--swim-gold); }
+.swim-tagline {
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 48rem;
+    margin: 0;
+}
+
+/* Tool sections */
+.swim-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: var(--space-2xl) var(--space-lg);
+}
+.swim-section h2 {
+    font-family: var(--font-display);
+    color: var(--swim-navy);
+    font-size: 1.9rem;
+    margin: 0 0 var(--space-xs);
+}
+.swim-section .swim-sub {
+    color: var(--swim-muted);
+    margin: 0 0 var(--space-xl);
+}
+
+.tool-card {
+    background: var(--swim-card);
+    border: 1px solid var(--swim-line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+}
+.tool-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-md) var(--space-xl);
+    padding: var(--space-xl);
+    border-bottom: 1.5px solid var(--swim-navy);
+}
+.tool-icon { width: 64px; height: 64px; border-radius: 14px; box-shadow: var(--shadow-sm); }
+.tool-name { font-family: var(--font-display); font-size: 1.6rem; color: var(--swim-navy); margin: 0; }
+.tool-strap { color: var(--swim-muted); margin: 0.15rem 0 0; }
+.tool-version {
+    margin-left: auto;
+    font-size: 0.9rem;
+    color: var(--swim-muted);
+    text-align: right;
+}
+.tool-version b { color: var(--swim-ink); }
+
+.tool-body {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: var(--space-xl);
+    padding: var(--space-xl);
+}
+.tool-body p { margin: 0 0 var(--space-md); line-height: 1.6; }
+.tool-body ol { padding-left: 1.4rem; line-height: 1.6; margin: 0; list-style: decimal; }
+.tool-body li { margin-bottom: 0.35rem; }
+
+.dl-buttons { display: flex; flex-direction: column; gap: var(--space-md); }
+.dl-button {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    border-radius: var(--radius-md);
+    background: var(--swim-navy);
+    color: var(--white);
+    text-decoration: none;
+    transition: background var(--transition-fast), transform var(--transition-fast);
+    border: 1px solid transparent;
+}
+.dl-button:hover { background: var(--swim-ocean); transform: translateY(-1px); }
+.dl-button.secondary { background: var(--white); color: var(--swim-navy); border-color: var(--swim-line); }
+.dl-button.secondary:hover { background: var(--swim-page-bg); }
+.dl-button svg { width: 28px; height: 28px; flex-shrink: 0; }
+.dl-button .dl-label { display: block; font-size: 0.75rem; opacity: 0.8; }
+.dl-button .dl-name { display: block; font-weight: 600; }
+.dl-meta { font-size: 0.8rem; color: var(--swim-muted); line-height: 1.5; margin: 0; word-break: break-all; }
+.dl-meta code { font-size: 0.75rem; }
+
+.tool-foot {
+    padding: var(--space-md) var(--space-xl);
+    border-top: 1px solid var(--swim-line);
+    background: #fbfcfd;
+    font-size: 0.9rem;
+    color: var(--swim-muted);
+}
+.tool-foot a { color: var(--swim-ocean); }
+
+.swim-note {
+    margin-top: var(--space-lg);
+    padding: var(--space-md) var(--space-lg);
+    border-left: 3px solid var(--swim-gold);
+    background: #fffaf0;
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+.swim-footer { background: var(--swim-navy); }
+.swim-footer .footer-links a:hover { color: var(--swim-gold); }
+
+@media (max-width: 800px) {
+    .swim-hero-content { flex-direction: column; text-align: center; }
+    .tool-body { grid-template-columns: 1fr; }
+    .tool-version { margin-left: 0; text-align: left; }
+}
