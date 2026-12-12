@@ -1,7 +1,7 @@
 // Written by scripts/publish.sh in the Second Hand repo. Do not edit by hand.
 window.SECOND_HAND_LATEST = {
-  version: "v1.1 (002e56d)",
+  version: "v1.2 (09e5b27)",
   date: "2026-12-12",
-  windows: { file: "TAC-Second-Hand-v1.1-windows.exe", size: "24 MB", sha256: "26b4f37a4094430b73eb6c6a63e5924a286fb7a3ece7778259dfa4baab1f8655" },
-  mac:     { file: "TAC-Second-Hand-v1.1-mac.zip",     size: "23 MB",     sha256: "61c4f038d5f6d92412a2561a4fbd5205a4d8020ac991bdc34122e5a7861a62d4" }
+  windows: { file: "TAC-Second-Hand-v1.2-windows.exe", size: "24 MB", sha256: "d22f9ea8acc3a166ddfbb25f89946d48d8b55ba458be0068178195675a27269f" },
+  mac:     { file: "TAC-Second-Hand-v1.2-mac.zip",     size: "22 MB",     sha256: "b0622111e36ec30424c98276f7a5e567aa59014717cca241c1972944c23ddad1" }
 };
