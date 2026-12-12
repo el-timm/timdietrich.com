@@ -64,7 +64,7 @@
                 <div class="tool-body">
                     <div>
                         <p>Timing systems and meet software do not always speak the same language. Second Hand is a small program that watches the folder one system writes its results into, reads each heat, and writes it out again in a format the other system already knows how to import. Nothing changes for the officials: pads stay primary, the new system becomes the backup, and the meet software is used exactly as before.</p>
-                        <p>Today it reads Olly Timing's per-heat results and writes Colorado Dolphin files for Hy-Tek Meet Manager (and SwimTopia). Readers and writers are pluggable, so other systems can follow.</p>
+                        <p>Today it reads Olly Timing's per-heat results and either adds them to a Swiss Timing Quantum's result files as backup button times, which Hy-Tek Meet Manager imports through its Quantum-AQ interface with no change to Hy-Tek, or writes Colorado Dolphin files for a pool whose Hy-Tek reads a Dolphin. Readers and writers are pluggable, so other systems can follow.</p>
                         <ol>
                             <li>Install it on the timing computer and point it at the results folder and a folder the meet-software computer can see.</li>
                             <li>Each heat shows up in the window a few seconds after it finishes, laid out like a heat sheet, with the race number the meet software will ask for.</li>
@@ -108,7 +108,7 @@
         </div>
     </footer>
 
-    <script src="latest.js?v=v1.1-002e56d"></script>
+    <script src="latest.js?v=v1.2-09e5b27"></script>
     <script>
         (function () {
             document.getElementById('copyright-year').textContent = new Date().getFullYear();
