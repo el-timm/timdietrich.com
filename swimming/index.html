@@ -117,10 +117,10 @@
             document.getElementById('sh-version').textContent = r.version;
             document.getElementById('sh-date').textContent = r.date;
             var win = document.getElementById('sh-win'), mac = document.getElementById('sh-mac');
-            win.href = 'downloads/' + r.windows.file;
+            win.href = r.windows.url;
             document.getElementById('sh-win-name').textContent = r.windows.file;
             document.getElementById('sh-win-meta').innerHTML = r.windows.size + ' &middot; SHA-256 <code>' + r.windows.sha256 + '</code>';
-            mac.href = 'downloads/' + r.mac.file;
+            mac.href = r.mac.url;
             document.getElementById('sh-mac-name').textContent = r.mac.file;
             document.getElementById('sh-mac-meta').innerHTML = r.mac.size + ' &middot; SHA-256 <code>' + r.mac.sha256 + '</code>';
         })();
